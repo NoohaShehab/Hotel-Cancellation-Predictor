@@ -1,0 +1,9 @@
+# ignore notebooks and data
+*.ipynb
+*.csv
+*.xlsx
+
+# other optional stuff to ignore
+__pycache__/
+*.pkl.old
+.DS_Store
